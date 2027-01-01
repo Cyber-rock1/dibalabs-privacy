@@ -521,6 +521,56 @@
     }
     .mini-link:hover { background: rgba(34, 211, 238, 0.18); }
 
+
+    .btn-dl {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-size: 12.5px;
+      font-weight: 800;
+      text-decoration: none;
+      color: #04131c;
+      background: linear-gradient(135deg, var(--cyan), #34d399);
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .btn-dl:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .btn-dl.pending {
+      background: rgba(148, 163, 184, 0.16);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .dl-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .dl-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+    .install-steps {
+      margin-top: 18px;
+      background: rgba(15, 22, 36, 0.72);
+      border: 1px dashed rgba(34, 211, 238, 0.32);
+      border-radius: 16px;
+      padding: 16px 20px;
+      font-size: 13.5px;
+      color: #cbd5f0;
+      text-align: center;
+    }
+    .install-steps strong { color: #fff; }
+
     /* Founder banner */
     .founder-card {
       display: flex;
@@ -731,6 +781,7 @@
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#services">What We Do</a>
         <a class="keep-mob" href="#apps">Apps</a>
+        <a href="#downloads">Downloads</a>
         <a href="#founder">Founder</a>
         <a class="keep-mob" href="#privacy">Privacy</a>
         <a class="nav-cta" href="#contact">Contact</a>
@@ -754,7 +805,7 @@
           <strong>Diba Labs</strong> is an independent app and web development studio founded by <strong>Diba Biswas</strong>. We craft clean, lightweight Android applications and modern web platforms designed for real-world everyday performance and user privacy.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#apps">Explore Our Apps &rarr;</a>
+          <a class="btn btn-primary" href="#downloads">Download APKs &darr;</a>
           <a class="btn btn-ghost" href="#privacy">Read Privacy Policy</a>
         </div>
 
@@ -840,7 +891,8 @@
               <span>Folders</span>
             </div>
             <div class="app-footer">
-              <a class="mini-link" href="#labs-music">Privacy Details &rarr;</a>
+              <a class="btn-dl" data-apk="downloads/labs-music.apk" href="downloads/labs-music.apk" download="LabsMusic-v1.1.0.apk">&#11015; Download APK</a>
+              <a class="mini-link" href="#labs-music">Privacy</a>
             </div>
           </article>
 
@@ -859,7 +911,8 @@
               <span>Fast UI</span>
             </div>
             <div class="app-footer">
-              <a class="mini-link" href="#labs-browser">Privacy Details &rarr;</a>
+              <a class="btn-dl" data-apk="downloads/labs-browser.apk" href="downloads/labs-browser.apk" download="LabsBrowser-v3.1.0.apk">&#11015; Download APK</a>
+              <a class="mini-link" href="#labs-browser">Privacy</a>
             </div>
           </article>
 
@@ -877,10 +930,76 @@
               <span>Mobile Web</span>
             </div>
             <div class="app-footer">
-              <a class="mini-link" href="https://cyber-rock1.github.io/your-socially/" target="_blank" rel="noopener">Open Website &#8599;</a>
-              <a class="mini-link" href="#your-socially">Privacy &rarr;</a>
+              <a class="btn-dl" data-apk="downloads/your-socially.apk" href="downloads/your-socially.apk" download="YourSocially.apk">&#11015; APK</a>
+              <a class="mini-link" href="https://cyber-rock1.github.io/your-socially/" target="_blank" rel="noopener">Web &#8599;</a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- DIRECT APK DOWNLOAD CENTER -->
+    <section id="downloads" class="block">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-tag">Download Center</div>
+          <h2>Direct Official APK Downloads</h2>
+          <p>Download clean, verified Android APK releases built directly by Diba Labs — free, safe, and easy to install.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card dl-card reveal">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <div class="app-emblem em-music" style="width:42px;height:42px;font-size:15px;">LM</div>
+              <div>
+                <h3 style="font-size:16.5px;margin-bottom:0;">Labs Music</h3>
+                <div style="font-size:12px;color:var(--mint);font-weight:700;">v1.1.0 &bull; 4.75 MB</div>
+              </div>
+            </div>
+            <p style="font-size:13px;">100% offline native audio studio with 5-band EQ, bass &amp; volume booster, pitch/speed control, A–B loop, and synced <code>.lrc</code> lyrics.</p>
+            <div class="dl-meta">
+              <span>Android 7.0+</span>
+              <span class="dl-status" data-status="downloads/labs-music.apk">Direct APK</span>
+            </div>
+            <a class="btn-dl" style="width:100%;" data-apk="downloads/labs-music.apk" href="downloads/labs-music.apk" download="LabsMusic-v1.1.0.apk">&#11015; Download Labs Music APK</a>
+          </div>
+
+          <div class="card dl-card reveal">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <div class="app-emblem em-browser" style="width:42px;height:42px;font-size:15px;">LB</div>
+              <div>
+                <h3 style="font-size:16.5px;margin-bottom:0;">Labs Browser</h3>
+                <div style="font-size:12px;color:var(--cyan);font-weight:700;">v3.1.0 &bull; 5.28 MB</div>
+              </div>
+            </div>
+            <p style="font-size:13px;">Fast, lightweight Android browser with native home dashboard, privacy controls, reading comfort, and in-app download manager.</p>
+            <div class="dl-meta">
+              <span>Android 7.0+</span>
+              <span class="dl-status" data-status="downloads/labs-browser.apk">Direct APK</span>
+            </div>
+            <a class="btn-dl" style="width:100%;" data-apk="downloads/labs-browser.apk" href="downloads/labs-browser.apk" download="LabsBrowser-v3.1.0.apk">&#11015; Download Labs Browser APK</a>
+          </div>
+
+          <div class="card dl-card reveal">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <div class="app-emblem em-social" style="width:42px;height:42px;font-size:15px;">YS</div>
+              <div>
+                <h3 style="font-size:16.5px;margin-bottom:0;">Your Socially</h3>
+                <div style="font-size:12px;color:#c4b5fd;font-weight:700;">Android &amp; Web</div>
+              </div>
+            </div>
+            <p style="font-size:13px;">Social platform for connecting, sharing posts, and exploring profiles seamlessly across mobile Android and web browsers.</p>
+            <div class="dl-meta">
+              <span>Android 7.0+</span>
+              <span class="dl-status" data-status="downloads/your-socially.apk">Direct APK</span>
+            </div>
+            <a class="btn-dl" style="width:100%;" data-apk="downloads/your-socially.apk" href="downloads/your-socially.apk" download="YourSocially.apk">&#11015; Download Your Socially APK</a>
+          </div>
+        </div>
+
+        <div class="install-steps reveal">
+          <strong>How to Install:</strong> Tap <strong>Download APK</strong> &rarr; Open the downloaded <code>.apk</code> file &rarr; Allow <strong>&ldquo;Install unknown apps&rdquo;</strong> if Android asks &rarr; Tap <strong>Install</strong>.
         </div>
       </div>
     </section>
@@ -1019,6 +1138,38 @@
       }
       window.addEventListener('hashchange', syncPolicyHighlight);
       syncPolicyHighlight();
+
+
+      // Check which APKs are live in downloads/ so visitors never hit a dead link
+      if (window.fetch) {
+        var checked = {};
+        document.querySelectorAll('[data-apk]').forEach(function (link) {
+          var url = link.getAttribute('data-apk');
+          if (!url || checked[url]) return;
+          checked[url] = true;
+          fetch(url, { method: 'HEAD' }).then(function (res) {
+            var statusEls = document.querySelectorAll('[data-status="' + url + '"]');
+            var btns = document.querySelectorAll('[data-apk="' + url + '"]');
+            if (res.ok) {
+              statusEls.forEach(function (el) { el.textContent = 'Ready'; el.style.color = '#10b981'; });
+            } else {
+              statusEls.forEach(function (el) { el.textContent = 'Upload Pending'; el.style.color = '#ff9966'; });
+              btns.forEach(function (b) {
+                b.classList.add('pending');
+                b.addEventListener('click', function (e) {
+                  e.preventDefault();
+                  if (toast) {
+                    toast.textContent = 'APK coming soon — check back shortly!';
+                    toast.textContent = 'Email copied: DibaLabs.io@gmail.com';
+          toast.classList.add('show');
+                    setTimeout(function () { toast.classList.remove('show'); }, 2400);
+                  }
+                });
+              });
+            }
+          }).catch(function () {});
+        });
+      }
 
       // Copy email button
       var btn = document.getElementById('copyEmailBtn');
