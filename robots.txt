@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyber-rock1.github.io/dibalabs-privacy/sitemap.xml

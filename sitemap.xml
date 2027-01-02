@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://cyber-rock1.github.io/dibalabs-privacy/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://cyber-rock1.github.io/dibalabs-privacy/diba-biswas.jpg</image:loc>
-      <image:title>Diba Biswas — App Developer &amp; Founder of Diba Labs</image:title>
-      <image:caption>Diba Biswas, App Developer from Jashore, Bangladesh, Founder and Owner of Diba Labs.</image:caption>
-    </image:image>
   </url>
 </urlset>
