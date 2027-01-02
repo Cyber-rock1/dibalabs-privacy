@@ -12,21 +12,61 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Person",
+        "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#founder",
+        "name": "Diba Biswas",
+        "jobTitle": "Founder & Owner",
+        "url": "https://cyber-rock1.github.io/dibalabs-privacy/#founder",
+        "email": "DibaLabs.io@gmail.com",
+        "description": "Founder and independent Android app and game developer at Diba Labs, based in Jashore, Bangladesh.",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Jashore, Bangladesh"
+        },
+        "worksFor": {
+          "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#organization"
+        },
+        "knowsAbout": [
+          "Android App Development",
+          "Kotlin",
+          "Offline File Transfer",
+          "3D Mobile Games"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/DibaBiswas.Officials?mibextid=ZbWKwL",
+          "https://youtube.com/@dibalabs?si=UgwjVa0iTBuiSj6B",
+          "https://github.com/Cyber-rock1"
+        ]
+      },
+      {
         "@type": "Organization",
+        "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#organization",
         "name": "Diba Labs",
+        "alternateName": "DibaLabs",
         "url": "https://cyber-rock1.github.io/dibalabs-privacy/",
         "email": "DibaLabs.io@gmail.com",
+        "location": {
+          "@type": "Place",
+          "name": "Jashore, Bangladesh"
+        },
         "sameAs": [
           "https://youtube.com/@dibalabs?si=UgwjVa0iTBuiSj6B",
           "https://github.com/Cyber-rock1"
         ],
         "description": "Independent Android app and game studio based in Jashore, Bangladesh.",
         "founder": {
-          "@type": "Person",
-          "name": "Diba Biswas",
-          "sameAs": [
-            "https://www.facebook.com/DibaBiswas.Officials?mibextid=ZbWKwL"
-          ]
+          "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#founder"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Labs File Transfer",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android",
+        "softwareVersion": "1.5.0",
+        "url": "https://cyber-rock1.github.io/dibalabs-privacy/#labs-file-transfer",
+        "author": {
+          "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#organization"
         }
       },
       {
@@ -34,27 +74,43 @@
         "name": "Labs Player 3D",
         "applicationCategory": "GameApplication",
         "operatingSystem": "Android",
-        "softwareVersion": "2.1.0"
+        "softwareVersion": "2.1.0",
+        "url": "https://cyber-rock1.github.io/dibalabs-privacy/#labs-player-3d",
+        "author": {
+          "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#organization"
+        }
       },
       {
         "@type": "SoftwareApplication",
         "name": "Labs Music",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Android",
-        "softwareVersion": "1.1.0"
+        "softwareVersion": "1.1.0",
+        "url": "https://cyber-rock1.github.io/dibalabs-privacy/#labs-music",
+        "author": {
+          "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#organization"
+        }
       },
       {
         "@type": "SoftwareApplication",
         "name": "Labs Browser",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Android",
-        "softwareVersion": "3.1.0"
+        "softwareVersion": "3.1.0",
+        "url": "https://cyber-rock1.github.io/dibalabs-privacy/#labs-browser",
+        "author": {
+          "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#organization"
+        }
       },
       {
         "@type": "SoftwareApplication",
         "name": "Your Socially",
         "applicationCategory": "SocialNetworkingApplication",
-        "operatingSystem": "Android"
+        "operatingSystem": "Android",
+        "url": "https://cyber-rock1.github.io/dibalabs-privacy/#your-socially",
+        "author": {
+          "@id": "https://cyber-rock1.github.io/dibalabs-privacy/#organization"
+        }
       }
     ]
   }
