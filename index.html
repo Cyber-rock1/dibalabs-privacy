@@ -725,18 +725,6 @@
       50% { height: 14px; }
     }
 
-    /* Click/Tap Shockwave Ripple */
-    .tap-ring {
-      position: fixed; width: 16px; height: 16px; border-radius: 50%;
-      border: 2px solid var(--teal); pointer-events: none; z-index: 1500;
-      transform: translate(-50%, -50%) scale(0.4);
-      animation: tapBurst 0.62s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-    @keyframes tapBurst {
-      0% { opacity: 0.85; transform: translate(-50%, -50%) scale(0.4); }
-      100% { opacity: 0; transform: translate(-50%, -50%) scale(5.4); }
-    }
-
     /* Subtle Hero Badge Shimmer */
     .eyebrow { position: relative; overflow: hidden; }
     .eyebrow::after {
@@ -1440,18 +1428,6 @@
           });
           btn.addEventListener('pointerleave', function () { btn.style.transform = ''; });
         });
-      }
-
-      // 5) Interactive Click/Tap Shockwave Ripple Burst
-      if (!reduceMotion) {
-        document.addEventListener('pointerdown', function (e) {
-          var ring = document.createElement('div');
-          ring.className = 'tap-ring';
-          ring.style.left = e.clientX + 'px';
-          ring.style.top = e.clientY + 'px';
-          document.body.appendChild(ring);
-          setTimeout(function () { if (ring.parentNode) ring.parentNode.removeChild(ring); }, 660);
-        }, { passive: true });
       }
 
       // Copy Email with Toast feedback
